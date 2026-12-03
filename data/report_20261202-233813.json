@@ -1,0 +1,222 @@
+{
+  "locations": 35,
+  "site_header_count": 34,
+  "homepage_claim": 35,
+  "off_directory": [
+    "bellhaven-meadows-of-findlay"
+  ],
+  "crm_accounts": 127,
+  "verified_ok": 34,
+  "proposals_by_type": {
+    "update": 1
+  },
+  "canonical_parent": {
+    "id": "0015QAPLGS3FVYEEEM",
+    "name": "Bellhaven Senior Living (Parent Account)"
+  },
+  "bellhaven_parents": [
+    {
+      "id": "0015QAPLGS3FVYEEEM",
+      "name": "Bellhaven Senior Living (Parent Account)",
+      "children": 39
+    }
+  ],
+  "field_map": {
+    "id": "account_id",
+    "name": "name",
+    "parent_id": "parent_id",
+    "status": "status",
+    "street": "billing_street",
+    "city": "billing_city",
+    "state": "billing_state",
+    "zip": "billing_zip",
+    "phone": "phone",
+    "care": "care_type",
+    "note": "note",
+    "lifetime_revenue": "lifetime_revenue",
+    "outstanding_ar": "outstanding_ar",
+    "duplicate_of": "duplicate_of_account",
+    "chow": "chow_current_account"
+  },
+  "scrape_warnings": [],
+  "state": {
+    "new": 0,
+    "refreshed": 0,
+    "already_decided": 1,
+    "failed_kept": 0,
+    "superseded": 0
+  },
+  "run_id": 3,
+  "verified": [
+    {
+      "location": "Amberly Manor",
+      "account_id": "00119D0A995BD37330",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven at Sycamore Ridge",
+      "account_id": "00191H7JR16471SZ34",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven at Union Square",
+      "account_id": "00130AF0193EC7239E",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Court of Altoona",
+      "account_id": "0011D2P3CWSHMF81C8",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Crossings of Lima",
+      "account_id": "001LGFPBJY4N9MB6KL",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Gardens of Monroe",
+      "account_id": "001U1750VLVJAGG1S5",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Healthcare Centre of Ashland",
+      "account_id": "001RJ0D7Z5MAZN5HX5",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Meadows of Findlay",
+      "account_id": "001UKEFGADQ8YCZ4YM",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Ashtabula",
+      "account_id": "001NXP9X46CWEPSLSV",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Batavia",
+      "account_id": "0017D69EE7B7609286",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Carlisle",
+      "account_id": "001735646226514043",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Chagrin Falls",
+      "account_id": "001RJU1X4NBWC1Q0G7",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Chesterton",
+      "account_id": "0013NUZQHQUEZ8DXEG",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Defiance",
+      "account_id": "001R4PXTUD9R6FNN8V",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Goshen",
+      "account_id": "001JQER1RMYKNRLNME",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Kalamazoo",
+      "account_id": "001NSHWKQD0YJLPQ20",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Kettering",
+      "account_id": "001WR41PYNWXCAE2X4",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Maplewood",
+      "account_id": "001L3LGR6W69J8DYYV",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Marietta",
+      "account_id": "00105F4026C3572255",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Marion",
+      "account_id": "0015L38R1Z5947ZZP7",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Meadville",
+      "account_id": "001KC1NG7EZDEKKA3T",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of New Carlisle",
+      "account_id": "001AQGPZ5G5VRES536",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Owosso",
+      "account_id": "001EGU7BMJ942ZTRE6",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Port Clinton",
+      "account_id": "001UELXDAKFRKB8932",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Portsmouth",
+      "account_id": "001CF3LDWVRGL09P4F",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Saline",
+      "account_id": "001MVVAPY6U5TVYRC4",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Tiffin",
+      "account_id": "0010A09E76D82C167A",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Wooster",
+      "account_id": "001W5G121A7SMRP58M",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Zanesville",
+      "account_id": "001H1JMVZWP46D5VUF",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Shores of Erie",
+      "account_id": "001CVBBCSDM7YHN220",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Terrace of Akron",
+      "account_id": "0019Y4J61ZBG4R00CD",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Willow Creek",
+      "account_id": "0017MN2JYAJBDS8WQZ",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Woods of Toledo",
+      "account_id": "0014DHACE6WQU3RMM5",
+      "confidence": "strong"
+    },
+    {
+      "location": "The Arbors at Bellhaven - Dayton",
+      "account_id": "0010KJFP601YNTZVDA",
+      "confidence": "strong"
+    }
+  ]
+}
