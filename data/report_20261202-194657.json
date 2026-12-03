@@ -1,0 +1,94 @@
+{
+  "locations": 34,
+  "site_header_count": 34,
+  "crm_accounts": 121,
+  "verified_ok": 10,
+  "proposals_by_type": {
+    "create": 3,
+    "update": 19,
+    "reparent": 4,
+    "duplicate": 7,
+    "chow": 2,
+    "orphan": 3
+  },
+  "canonical_parent": {
+    "id": "0015QAPLGS3FVYEEEM",
+    "name": "Bellhaven Senior Living (Parent Account)"
+  },
+  "bellhaven_parents": [
+    {
+      "id": "0015QAPLGS3FVYEEEM",
+      "name": "Bellhaven Senior Living (Parent Account)",
+      "children": 29
+    }
+  ],
+  "field_map": {
+    "id": "account_id",
+    "name": "name",
+    "parent_id": "parent_id",
+    "status": "status",
+    "street": "billing_street",
+    "city": "billing_city",
+    "state": "billing_state",
+    "zip": "billing_zip",
+    "phone": "phone",
+    "note": "note",
+    "lifetime_revenue": "lifetime_revenue",
+    "outstanding_ar": "outstanding_ar",
+    "duplicate_of": "duplicate_of_account",
+    "chow": "chow_current_account"
+  },
+  "scrape_warnings": [],
+  "verified": [
+    {
+      "location": "Bellhaven Court of Altoona",
+      "account_id": "0011D2P3CWSHMF81C8",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Kalamazoo",
+      "account_id": "001NSHWKQD0YJLPQ20",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Maplewood",
+      "account_id": "001L3LGR6W69J8DYYV",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Meadville",
+      "account_id": "001KC1NG7EZDEKKA3T",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of New Carlisle",
+      "account_id": "001AQGPZ5G5VRES536",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Owosso",
+      "account_id": "001EGU7BMJ942ZTRE6",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Saline",
+      "account_id": "001MVVAPY6U5TVYRC4",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven of Wooster",
+      "account_id": "001W5G121A7SMRP58M",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Terrace of Akron",
+      "account_id": "0019Y4J61ZBG4R00CD",
+      "confidence": "strong"
+    },
+    {
+      "location": "Bellhaven Woods of Toledo",
+      "account_id": "0014DHACE6WQU3RMM5",
+      "confidence": "strong"
+    }
+  ]
+}

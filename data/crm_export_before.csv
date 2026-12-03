@@ -1,0 +1,122 @@
+account_id,billing_city,billing_state,billing_street,billing_zip,care_type,chow_current_account,created_by_candidate,duplicate_of_account,lifetime_revenue,name,note,outstanding_ar,parent_id,parent_name,phone,status,updated_at
+001UXEM0PCSUVRAYPF,Grand Rapids,MI,9320 Cherry Blvd,49503,Skilled Nursing,,False,,0,Amberly Care Center,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(734) 611-4393,Active,2026-12-03 00:03:40Z
+001DPANQQTRR1LXFY4,Parma,OH,9735 Maple St,44129,Assisted Living,,False,,0,Amberly Estates,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(517) 216-2060,Active,2026-12-03 00:03:40Z
+00192CFL38Y0U4Q887,Pittsburgh,PA,2974 Water Dr,15213,Memory Care,,False,,5000,Amberly Gardens,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(517) 384-2716,Active,2026-12-03 00:03:40Z
+0015D74ZLRY810RGY5,Colorado Springs,CO,918 S Nevada Ave,80903,Assisted Living,,False,,0,Amberly Manor,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(734) 358-9267,Active,2026-12-03 00:03:40Z
+0010KJFP601YNTZVDA,Dayton,OH,2210 Salem Ave,45406,Memory Care,,False,,0,Arbors at Bellhaven Dayton,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(216) 659-9837,Active,2026-12-03 00:03:40Z
+001YQH5RQ9VL8C42GU,Elkhart,IN,3183 Lake Rd,46514,Skilled Nursing,,False,,0,Aspen Court Assisted Living,,0,,,(419) 413-4409,Inactive,2026-12-03 00:03:40Z
+001BR49KRHQDR5HCVS,Harrisburg,PA,6541 Adams Ave,17104,Skilled Nursing,,False,,130000,Aspen Court Nursing & Rehabilitation,,0,,,(260) 663-9788,Active,2026-12-03 00:03:40Z
+00116ETS45BL7DTQP7,Alliance,OH,1785 Freshley Ave,44601,Skilled Nursing,,False,,0,Bellhaven Care Center of Alliance,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(734) 358-4538,Active,2026-12-03 00:03:40Z
+0011D2P3CWSHMF81C8,Altoona,PA,1125 Logan Boulevard,16602,Assisted Living,,False,,61000,Bellhaven Court of Altoona,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(517) 573-9493,Active,2026-12-03 00:03:40Z
+001LGFPBJY4N9MB6KL,Lima,OH,3115 N Cole St,45801,Assisted Living,,False,,47000,Bellhaven Crossings of Lima,,0,001FJZYHR7MLFMNPLL,Harborview Care Group (Parent Account),(734) 872-9575,Active,2026-12-03 00:03:40Z
+001U1750VLVJAGG1S5,Monroe,MI,750 Stewart Rd,48162,Assisted Living,,False,,0,Bellhaven Gardens of Monroe,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(814) 291-2902,Active,2026-12-03 00:03:40Z
+001RJ0D7Z5MAZN5HX5,Ashland,OH,1631 Claremont Ave,44805,Skilled Nursing,,False,,0,Bellhaven Health Care Center of Ashland,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(734) 319-7813,Active,2026-12-03 00:03:40Z
+001UKEFGADQ8YCZ4YM,Findlay,OH,1800 N Blanchard St,45840,Assisted Living,,False,,22000,Bellhaven Meadows of Findlay,,0,,,(330) 975-2492,Active,2026-12-03 00:03:40Z
+001TZCSTBZFM6K5BGN,Grove City,OH,3985 Broadway,43123,Skilled Nursing,,False,,0,Bellhaven Rehab and Nursing of Grove City,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(614) 555-7729,Active,2026-12-03 00:03:40Z
+0015QAPLGS3FVYEEEM,,,,,,,False,,0,Bellhaven Senior Living (Parent Account),,0,,,(260) 328-5930,Active,2026-12-03 00:03:40Z
+001CVBBCSDM7YHN220,Erie,PA,4930 W Lake Rd,16505,Assisted Living,,False,,0,Bellhaven Shores of Erie,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(419) 495-1741,Active,2026-12-03 00:03:40Z
+0019Y4J61ZBG4R00CD,Akron,OH,55 Ridgewood Ave,44313,Assisted Living,,False,,101000,Bellhaven Terrace of Akron,,9000,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(260) 899-4605,Active,2026-12-03 00:03:40Z
+0014DHACE6WQU3RMM5,Toledo,OH,4850 Northwest Sylvania Avenue,43623,Memory Care,,False,,54000,Bellhaven Woods of Toledo,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(734) 388-8242,Active,2026-12-03 00:03:40Z
+001NXP9X46CWEPSLSV,Ashtabula,OH,PO Box 517,44004,Skilled Nursing,,False,,0,Bellhaven of Ashtabula,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(260) 440-4975,Active,2026-12-03 00:03:40Z
+0016PVXH4B25HWR7QE,Coldwater,MI,90 N Michigan Ave,49036,Assisted Living,,False,,0,Bellhaven of Coldwater,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(814) 581-1138,Active,2026-12-03 00:03:40Z
+001R4PXTUD9R6FNN8V,Defiance,OH,700 Carpenter Road,43512,Skilled Nursing,,False,,66000,Bellhaven of Defiance,,9500,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(231) 238-4862,Active,2026-12-03 00:03:40Z
+001JQER1RMYKNRLNME,Goshen,IN,1610 College Avenue,46526,Assisted Living,,False,,121000,Bellhaven of Goshen,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(517) 409-8156,Active,2026-12-03 00:03:40Z
+001NSHWKQD0YJLPQ20,Kalamazoo,MI,3222 Gull Road,49048,Skilled Nursing,,False,,0,Bellhaven of Kalamazoo,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(231) 460-1964,Active,2026-12-03 00:03:40Z
+001L3LGR6W69J8DYYV,Maplewood,OH,210 Orchard Ln,44280,Assisted Living,,False,,0,Bellhaven of Maplewood,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(614) 250-9447,Active,2026-12-03 00:03:40Z
+001A34WFSUYHCRBLFT,Marietta,OH,805 Colegate Drive,45750,Skilled Nursing,,False,,51250,Bellhaven of Marietta,,3800,001FWSQ30SFW6S7604,Cedar Trail Communities (Parent Account),(419) 353-5019,Active,2026-12-03 00:03:40Z
+0015L38R1Z5947ZZP7,Marion,OH,199 Barks Road West,43302,Skilled Nursing,,False,,87000,Bellhaven of Marion,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(330) 314-3109,Active,2026-12-03 00:03:40Z
+001KC1NG7EZDEKKA3T,Meadville,PA,341 Chestnut Street,16335,Skilled Nursing,,False,,87000,Bellhaven of Meadville,,1000,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(419) 848-5389,Active,2026-12-03 00:03:40Z
+001AQGPZ5G5VRES536,New Carlisle,OH,875 Elm St,45344,Skilled Nursing,,False,,156000,Bellhaven of New Carlisle,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(614) 900-2177,Active,2026-12-03 00:03:40Z
+001EGU7BMJ942ZTRE6,Owosso,MI,1120 W Main St,48867,Assisted Living,,False,,0,Bellhaven of Owosso,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(734) 503-1363,Active,2026-12-03 00:03:40Z
+001QU150PM4Z15UA71,Owosso,MI,1120 West Main Street,48867,Assisted Living,,False,,0,Bellhaven of Owosso,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(330) 383-5991,Active,2026-12-03 00:03:40Z
+001UELXDAKFRKB8932,Port Clinton,OH,1420 Harbor Point Dr,43452,Skilled Nursing,,False,,0,Bellhaven of Port Clinton,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(614) 512-8712,Active,2026-12-03 00:03:40Z
+001CF3LDWVRGL09P4F,Portsmouth,OH,2222 Gallia St,45626,Skilled Nursing,,False,,0,Bellhaven of Portsmouth,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(330) 431-2495,Active,2026-12-03 00:03:40Z
+001MVVAPY6U5TVYRC4,Saline,MI,980 West Michigan Avenue,48176,Skilled Nursing,,False,,0,Bellhaven of Saline,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(614) 868-2766,Active,2026-12-03 00:03:40Z
+001SXSF4ELF0Z2LGDM,Sandusky,OH,2715 Columbus Ave,44870,Skilled Nursing,,False,,130000,Bellhaven of Sandusky,,5200,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(260) 212-1086,Active,2026-12-03 00:03:40Z
+00191H7JR16471SZ34,Miamisburg,OH,7420 Sycamore Ridge Dr,45342,Assisted Living,,False,,0,Bellhaven of Sycamore Ridge,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(419) 982-7764,Active,2026-12-03 00:03:40Z
+001U6RW32TY0WSXZZB,Tiffin,OH,45 St Lawrence Dr,44883,Skilled Nursing,,False,,84000,Bellhaven of Tiffin,,12400,001FWSQ30SFW6S7604,Cedar Trail Communities (Parent Account),(614) 829-9278,Active,2026-12-03 00:03:40Z
+001W5G121A7SMRP58M,Wooster,OH,2301 Cleveland Rd,44691,Skilled Nursing,,False,,25000,Bellhaven of Wooster,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(517) 712-7557,Active,2026-12-03 00:03:40Z
+001GSSHJACJUH7SAZW,Cleveland,OH,3359 Hill Blvd,44109,Independent Living,,False,,164000,Bristol Manor Assisted Living,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(260) 877-2893,Active,2026-12-03 00:03:40Z
+001UUR3JX8J02F4H60,Lansing,MI,1095 Franklin Blvd,48912,Memory Care,,False,,81000,Bristol Manor Care Center,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(517) 804-5698,Active,2026-12-03 00:03:40Z
+001WC2VPMSRMLGKEFS,Cleveland,OH,651 Adams Rd,44109,Assisted Living,,False,,47000,Bristol Manor Gardens,,4500,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(216) 286-8610,Active,2026-12-03 00:03:40Z
+001JRN31SRNB2KFW23,Cincinnati,OH,5045 High Blvd,45219,Independent Living,,False,,138000,Bristol Manor Village,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(330) 678-9013,Active,2026-12-03 00:03:40Z
+001AJP0LUZH4MP97NN,Scranton,PA,6969 Oak Ave,18503,Memory Care,,False,,0,Brookfield Estates,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(517) 800-8256,Active,2026-12-03 00:03:40Z
+001YTHGSDPVYZKCEMU,Canton,OH,1541 Washington Ave,44708,Assisted Living,,False,,8000,Brookfield Manor,,0,,,(517) 552-5410,Active,2026-12-03 00:03:40Z
+001FWSQ30SFW6S7604,,,,,,,False,,0,Cedar Trail Communities (Parent Account),,0,,,(517) 353-4488,Active,2026-12-03 00:03:40Z
+0011AB44D05WLA9HTX,Monroe,MI,750 Stewart Road,48162,Assisted Living,,False,,0,Cedar Trail of Monroe,,0,001FWSQ30SFW6S7604,Cedar Trail Communities (Parent Account),(216) 748-7799,Active,2026-12-03 00:03:40Z
+001H1JMVZWP46D5VUF,Zanesville,OH,2680 Maple Avenue,43701,Skilled Nursing,,False,,0,Cedar Trail of Zanesville,,0,001FWSQ30SFW6S7604,Cedar Trail Communities (Parent Account),(517) 817-8191,Active,2026-12-03 00:03:40Z
+0013NUZQHQUEZ8DXEG,Chesterton,IN,1250 Northwest Franklin St,46304,Skilled Nursing,,False,,0,Chesterton Senior Commons,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(216) 551-3978,Active,2026-12-03 00:03:40Z
+0017M8U4SRVSZUNLJQ,Parma,OH,2265 Franklin Ave,44129,Memory Care,,False,,0,Chestnut Grove Estates,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(814) 266-8170,Active,2026-12-03 00:03:40Z
+0016LW0Q6XE146JN6B,Cleveland,OH,3457 Jefferson Dr,44109,Skilled Nursing,,False,,0,Chestnut Grove Manor,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(231) 503-9120,Active,2026-12-03 00:03:40Z
+0016QD1DKVTB3RS2HZ,Scranton,PA,8541 Franklin Blvd,18503,Memory Care,,False,,0,Chestnut Grove Rehabilitation Center,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(260) 487-3262,Active,2026-12-03 00:03:40Z
+001R4J81D1FWNQF7WW,Canton,OH,4540 Lincoln St,44708,Skilled Nursing,,False,,0,Chestnut Grove Senior Living,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(614) 766-4661,Active,2026-12-03 00:03:40Z
+001635XYQP9EZ7JGCN,Lansing,MI,6981 Jefferson Ave,48912,Assisted Living,,False,,0,Clearbrook Nursing & Rehabilitation,,0,,,(231) 896-4563,Active,2026-12-03 00:03:40Z
+001BP1CWFQELP1V08N,Scranton,PA,8400 Union Blvd,18503,Memory Care,,False,,49000,Clearbrook Senior Living,,8000,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(614) 453-5867,Active,2026-12-03 00:03:40Z
+00148CGC4SFDTJTPPR,Ann Arbor,MI,2671 Adams Ave,48104,Independent Living,,False,,0,Crestwood Commons,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(216) 277-8324,Active,2026-12-03 00:03:40Z
+001S10VS057X9M2JX8,Cincinnati,OH,8719 River Rd,45219,Memory Care,,False,,0,Crestwood Manor,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(330) 921-1185,Active,2026-12-03 00:03:40Z
+0017SSGTAWFPLVXABR,Mansfield,OH,1969 Mill Dr,44903,Independent Living,,False,,152000,Crestwood Village,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(260) 761-8215,Active,2026-12-03 00:03:40Z
+001Q0SVXRKXY6GW135,South Bend,IN,8420 Mill Dr,46601,Memory Care,,False,,0,Doverdale Place,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(419) 596-3837,Active,2026-12-03 00:03:40Z
+001CD6YDT7NCAERSUV,Harrisburg,PA,7045 High St,17104,Independent Living,,False,,134000,Doverdale Rehabilitation Center,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(260) 783-8569,Active,2026-12-03 00:03:40Z
+001E49NRPBQGBELSHY,Elkhart,IN,7977 Jefferson Dr,46514,Assisted Living,,False,,0,Fox Run Senior Living,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(419) 873-6368,Active,2026-12-03 00:03:40Z
+001WQE9H25YMEWBARU,Scranton,PA,5880 Church Rd,18503,Skilled Nursing,,False,,0,Golden Gate Gardens,,0,,,(814) 439-5061,Active,2026-12-03 00:03:40Z
+001X5Q9PV6ZSZH9QVB,Fort Wayne,IN,3967 Hill Ave,46805,Skilled Nursing,,False,,0,Golden Gate Health Campus,,0,,,(231) 500-8951,Active,2026-12-03 00:03:40Z
+001FJZYHR7MLFMNPLL,,,,,,,False,,0,Harborview Care Group (Parent Account),,0,,,(517) 561-9289,Active,2026-12-03 00:03:40Z
+001JD2MWRA74LTSN24,Port Clinton,OH,1420 Harbor Point Drive,43452,Skilled Nursing,,False,,0,Harborview Nursing & Rehab of Port Clinton,,0,001FJZYHR7MLFMNPLL,Harborview Care Group (Parent Account),(216) 314-1338,Active,2026-12-03 00:03:40Z
+001BLYF02K97SZLZHH,Erie,PA,4930 West Lake Road,16505,Assisted Living,,False,,0,Harborview Shores of Erie,,0,001FJZYHR7MLFMNPLL,Harborview Care Group (Parent Account),(517) 775-8456,Active,2026-12-03 00:03:40Z
+001E1GVNM5FJMBVB7F,South Bend,IN,4507 Water St,46601,Memory Care,,False,,0,Harvest Hill Assisted Living,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(614) 959-7862,Inactive,2026-12-03 00:03:40Z
+001U1PFB1Q5HMGTNN1,Youngstown,OH,1149 Park Dr,44505,Assisted Living,,False,,156000,Harvest Hill Care Center,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(216) 464-9051,Active,2026-12-03 00:03:40Z
+001108R31WACG88ZAS,Allentown,PA,8809 Lincoln Ave,18102,Independent Living,,False,,0,Harvest Hill Commons,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(517) 628-1034,Active,2026-12-03 00:03:40Z
+001FLBJX4DH6BCXLAV,Springfield,OH,3054 River Ave,45503,Assisted Living,,False,,6000,Harvest Hill Estates,,4000,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(260) 791-6034,Inactive,2026-12-03 00:03:40Z
+001PTS4H6C782Q8ULB,Elkhart,IN,4192 Spring St,46514,Skilled Nursing,,False,,0,Harvest Hill Health Campus,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(260) 905-7973,Active,2026-12-03 00:03:40Z
+001CRBM9TKD9F721PG,Youngstown,OH,3925 Cherry Dr,44505,Independent Living,,False,,0,Harvest Hill Nursing & Rehabilitation,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(260) 533-5197,Active,2026-12-03 00:03:40Z
+001CUX47U01QEEA1B7,Muncie,IN,138 Mill Dr,47303,Memory Care,,False,,0,Harvest Hill Senior Living,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(814) 534-1831,Active,2026-12-03 00:03:40Z
+001GHXNGX101RS6W00,Grand Rapids,MI,793 Park Rd,49503,Skilled Nursing,,False,,173000,Heritage Estates,,0,,,(231) 586-7577,Active,2026-12-03 00:03:40Z
+0014GZE6WNGWEC5V2U,Allentown,PA,313 Church Ave,18102,Independent Living,,False,,83000,Heritage Nursing & Rehabilitation,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(216) 556-9457,Active,2026-12-03 00:03:40Z
+001N5WGUBLJA45R30X,Youngstown,OH,3516 Lake Ave,44505,Skilled Nursing,,False,,0,Heritage Place,,0,,,(517) 560-7992,Active,2026-12-03 00:03:40Z
+0015AGVJ430WV72PF0,Fort Wayne,IN,7718 High St,46805,Memory Care,,False,,84000,Heritage Village,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(734) 502-9339,Active,2026-12-03 00:03:40Z
+0016M7QA3RN7P2VQ9J,Canton,OH,7639 Center Blvd,44708,Assisted Living,,False,,0,Ivy Gate Village,,0,,,(814) 344-9504,Active,2026-12-03 00:03:40Z
+001HSFH7Z9T3HHTXHU,Pittsburgh,PA,4556 Water Ave,15213,Skilled Nursing,,False,,28000,Juniper Place,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(330) 580-2810,Inactive,2026-12-03 00:03:40Z
+001DAAUWV2J3SHQJ34,,,,,,,False,,0,Juniper Point Healthcare (Parent Account),,0,,,(614) 212-1465,Active,2026-12-03 00:03:40Z
+0016N93HJ285TTBB4B,Harrisburg,PA,9672 Park Ave,17104,Skilled Nursing,,False,,120000,Juniper Village,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(614) 486-1678,Active,2026-12-03 00:03:40Z
+001WR41PYNWXCAE2X4,Kettering,OH,3313 Wilmington Pike,45429,Skilled Nursing,,False,,0,Kettering Care Centre,,0,001FJZYHR7MLFMNPLL,Harborview Care Group (Parent Account),(419) 600-2603,Active,2026-12-03 00:03:40Z
+0016KTS1UAWBRXS09J,Kettering,OH,3313 Wilmington Pike,45429,Skilled Nursing,,False,,0,Kettering Nursing & Rehabilitation,,0,,,(216) 345-3441,Active,2026-12-03 00:03:40Z
+001B7XZAA3AFALS9GP,Kettering,OH,3313 Wilmington Pk,45429,Skilled Nursing,,False,,0,Kettering Senior Campus,,0,001FWSQ30SFW6S7604,Cedar Trail Communities (Parent Account),(517) 646-8751,Active,2026-12-03 00:03:40Z
+0015ZXZETFJ956SSXU,Canton,OH,2526 High Rd,44708,Assisted Living,,False,,52000,Lakeside Commons,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(517) 714-1279,Active,2026-12-03 00:03:40Z
+0019M1Z45PGV2DJ971,Maplewood,OH,431 Main St,44280,Skilled Nursing,,False,,0,Maplewood Senior Care Center,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(614) 773-5688,Active,2026-12-03 00:03:40Z
+001D86GEE4YLY5TH5S,Lansing,MI,6757 Cherry Blvd,48912,Skilled Nursing,,False,,52000,Meadowbrook Commons,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(330) 511-2660,Active,2026-12-03 00:03:40Z
+001Z0D5SF5XLCWC23P,Pittsburgh,PA,2051 Center Blvd,15213,Assisted Living,,False,,153000,Meadowbrook Health Campus,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(260) 756-5431,Active,2026-12-03 00:03:40Z
+0016UKUD5Q6TLUPWDY,Lansing,MI,2951 Washington Dr,48912,Memory Care,,False,,0,Meadowbrook Place,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(814) 288-6560,Active,2026-12-03 00:03:40Z
+0015MU8AUMAK4S60L9,Lansing,MI,5986 Cherry St,48912,Independent Living,,False,,59000,Meadowbrook Senior Living,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(614) 596-2373,Inactive,2026-12-03 00:03:40Z
+0017JP8Z1UQ763BVK3,Sandusky,OH,2715 Columbus Ave,44870,Skilled Nursing,,False,,0,Millstone Care of Sandusky,,0,001YRHHXQ5HJ0TCL2U,Millstone Health Partners (Parent Account),(614) 307-3608,Active,2026-12-03 00:03:40Z
+001YRHHXQ5HJ0TCL2U,,,,,,,False,,0,Millstone Health Partners (Parent Account),,0,,,(517) 908-5310,Active,2026-12-03 00:03:40Z
+00159PL81N38KM4FHM,Monroe,MI,750 Stewart Rd,48162,Assisted Living,,False,,0,Monroe Gardens Care Center,,0,001FJZYHR7MLFMNPLL,Harborview Care Group (Parent Account),(330) 501-4496,Active,2026-12-03 00:03:40Z
+001AUYU58KMWDYXQA6,South Bend,IN,2781 Water Rd,46601,Skilled Nursing,,False,,160000,Northfield Care Center,,5500,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(260) 655-1438,Active,2026-12-03 00:03:40Z
+00199LM13DSYJ6EBNG,Columbus,OH,1477 Franklin Rd,43215,Skilled Nursing,,False,,0,Northfield Rehabilitation Center,,0,,,(614) 598-7814,Inactive,2026-12-03 00:03:40Z
+001CBDQSNJUVEG0HDH,Youngstown,OH,4457 Church Blvd,44505,Independent Living,,False,,150000,Oakmont Rehabilitation Center,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(814) 364-5483,Active,2026-12-03 00:03:40Z
+001D7LLN6KBKRF7NYE,Elkhart,IN,2029 Center Blvd,46514,Independent Living,,False,,0,Prairie View Estates,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(216) 609-5806,Active,2026-12-03 00:03:40Z
+001RJU1X4NBWC1Q0G7,Chagrin Falls,OH,150 River St,44022,Assisted Living,,False,,0,Riverbend Manor Care Center,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(517) 457-9548,Active,2026-12-03 00:03:40Z
+0018L6DVPRS7Y0QPRM,Cincinnati,OH,6598 Franklin Ave,45219,Memory Care,,False,,0,Rosewood Care Center,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(814) 353-2738,Active,2026-12-03 00:03:40Z
+001LBTBSAQ54KNX4WG,Columbus,OH,841 Park Dr,43215,Skilled Nursing,,False,,0,Rosewood Gardens,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(330) 827-1043,Active,2026-12-03 00:03:40Z
+0017B6CMNGFQ8MB8YS,Cincinnati,OH,1673 Lake Rd,45219,Assisted Living,,False,,0,Rosewood Manor,,0,,,(734) 332-6605,Active,2026-12-03 00:03:40Z
+001N7WFJCG16TZGL6Y,Pittsburgh,PA,6015 Mill Ave,15213,Memory Care,,False,,66000,Rosewood Nursing & Rehabilitation,,4500,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(517) 267-1422,Active,2026-12-03 00:03:40Z
+001C073YV3VB0YQDBR,Scranton,PA,6851 Water Rd,18503,Memory Care,,False,,0,Rosewood Senior Living,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(419) 612-4199,Active,2026-12-03 00:03:40Z
+001KC7UVYEYAZ8M6GN,Springfield,OH,5462 Maple Ave,45503,Skilled Nursing,,False,,121000,Rosewood Village,,0,,,(231) 827-7038,Active,2026-12-03 00:03:40Z
+001RJFTJ3XYSUDV3KG,Harrisburg,PA,5181 River Ave,17104,Memory Care,,False,,54000,Silver Birch Assisted Living,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(814) 837-9717,Active,2026-12-03 00:03:40Z
+001SQ3L8LDXR02QLVG,Flint,MI,7412 Center Rd,48503,Assisted Living,,False,,0,Silver Birch Rehabilitation Center,,0,,,(814) 279-4589,Active,2026-12-03 00:03:40Z
+001PFE1QRNNGC5XS9U,Columbus,OH,4948 Center Dr,43215,Memory Care,,False,,19000,Sterling Oaks Gardens,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(614) 694-4503,Inactive,2026-12-03 00:03:40Z
+00139TNDS8HNLUZ5A6,,,,,,,False,,0,Stonebridge Eldercare (Parent Account),,0,,,(260) 311-6533,Active,2026-12-03 00:03:40Z
+001PH31GJV5JATTYR4,Flint,MI,3536 Franklin Blvd,48503,Memory Care,,False,,18000,Stonebridge Senior Living,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(330) 414-3130,Active,2026-12-03 00:03:40Z
+0017MN2JYAJBDS8WQZ,Portage,MI,8060 Willow Creek Lane,49024,Memory Care,,False,,0,Sunny Acres Retirement Home,,0,0015QAPLGS3FVYEEEM,Bellhaven Senior Living (Parent Account),(216) 898-7925,Active,2026-12-03 00:03:40Z
+0016UJWS19L5NT0FVX,Elkhart,IN,5348 Jefferson Rd,46514,Memory Care,,False,,102000,Timber Ridge Health Campus,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(260) 571-9931,Active,2026-12-03 00:03:40Z
+001TNJACR5MSJBBCJ6,Fort Wayne,IN,897 Union Dr,46805,Independent Living,,False,,0,Timber Ridge Nursing & Rehabilitation,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(517) 401-1953,Active,2026-12-03 00:03:40Z
+001UTL2M7C6E7SD74K,Muncie,IN,7349 Oak Ave,47303,Assisted Living,,False,,0,Timber Ridge Village,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(814) 766-4957,Active,2026-12-03 00:03:40Z
+001GNU41AVXZRLLJ9P,New Albany,OH,240 Market St,43054,Assisted Living,,False,,0,Union Square Senior Living,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(260) 782-4620,Active,2026-12-03 00:03:40Z
+001JL9B1K2SX8PLC0G,Flint,MI,4645 Adams Ave,48503,Assisted Living,,False,,0,Willowbrook Assisted Living,,0,,,(734) 878-3377,Active,2026-12-03 00:03:40Z
+0019JN0ZZPVQDTQQP9,Harrisburg,PA,6277 Lake Ave,17104,Assisted Living,,False,,124000,Willowbrook Commons,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(231) 717-9852,Inactive,2026-12-03 00:03:40Z
+001Q1NFCVW57WXGXZ1,Cleveland,OH,5074 Adams Ave,44109,Independent Living,,False,,0,Willowbrook Gardens,,0,,,(419) 250-7839,Active,2026-12-03 00:03:40Z
+001S2E8GJCGHSWXU8F,Fort Wayne,IN,4092 Maple Ave,46805,Independent Living,,False,,0,Willowbrook Nursing & Rehabilitation,,0,,,(419) 204-5258,Inactive,2026-12-03 00:03:40Z
+001DZYWL58F82VGFMR,Elkhart,IN,7670 Church Ave,46514,Assisted Living,,False,,0,Winding Creek Assisted Living,,0,00139TNDS8HNLUZ5A6,Stonebridge Eldercare (Parent Account),(330) 779-4313,Active,2026-12-03 00:03:40Z
+001MNE59UM9H78PVEG,Elkhart,IN,5224 Maple Ave,46514,Skilled Nursing,,False,,140000,Winding Creek Commons,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(330) 620-2366,Active,2026-12-03 00:03:40Z
+0014RVA32X0EBHFHRN,Scranton,PA,1404 Cherry Ave,18503,Assisted Living,,False,,6000,Winding Creek Estates,,0,,,(330) 316-8435,Active,2026-12-03 00:03:40Z
+001GZJ85RDBHCV1HG9,Ann Arbor,MI,4776 Hill Dr,48104,Assisted Living,,False,,0,Winding Creek Gardens,,0,001DAAUWV2J3SHQJ34,Juniper Point Healthcare (Parent Account),(517) 643-2788,Active,2026-12-03 00:03:40Z
+001EXHQSTKFJW1S18Z,Scranton,PA,1780 River St,18503,Independent Living,,False,,60000,Winding Creek Health Campus,,0,,,(614) 523-5809,Active,2026-12-03 00:03:40Z

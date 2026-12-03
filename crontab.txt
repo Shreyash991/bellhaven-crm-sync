@@ -1,0 +1,5 @@
+# Daily at 06:15 local time. The pipeline only PROPOSES changes (read-only CRM client);
+# reviewers approve in the app later. Re-runs are safe: decided proposals are never re-proposed.
+# Install with:  crontab crontab.txt   (edit the path first)
+BH_TOKEN=bh_xxxxxxxxxxxxxxxx
+15 6 * * * cd /opt/bellhaven-crm-sync && /usr/bin/python3 pipeline.py >> logs/pipeline.log 2>&1
